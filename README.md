@@ -1,16 +1,22 @@
-## Hi there 👋
+# Welcome to my GitHub profile
 
-<!--
-**Amith-006/Amith-006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a student at Leeds Beckett University, currently developing my programming and computing skills.
 
-Here are some ideas to get you started:
+## Currently Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python programming
+- Git and GitHub
+- Markdown
+- Jupyter Notebooks
+- Problem-solving
+
+## Tools
+
+- Visual Studio Code
+- Python
+- Git
+- GitHub
+
+## My Goals
+
+I aim to improve my programming skills, develop practical projects and build a professional portfolio throughout my university studies.
